@@ -1,16 +1,109 @@
-# React + Vite
+# ☁️ Cloud Security Team Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React-based Cloud Security Team Dashboard designed for AWS security visibility, threat monitoring, compliance tracking, and cyber threat intelligence awareness.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Overview
 
-## React Compiler
+This project simulates a Cloud Security Operations dashboard used by security engineers to monitor cloud environments, security events, and compliance status.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The dashboard provides a centralized view of:
 
-## Expanding the ESLint configuration
+- AWS IAM metrics
+- WAF security events
+- CloudTrail activity
+- Security alerts
+- Security posture score
+- Cyber Threat Intelligence visibility
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Features
+
+### Dashboard Overview
+- Security KPI cards
+- Security score visualization
+- Recent security events panel
+
+### AWS Security Monitoring
+- IAM User Statistics
+- WAF Event Tracking
+- CloudTrail Activity Monitoring
+- Security Alert Dashboard
+
+### Compliance & Visibility
+- Compliance section
+- Security posture monitoring
+- Cloud asset visibility
+
+### User Interface
+- Modern enterprise design
+- AWS-inspired styling
+- Responsive layout
+- Sidebar navigation
+
+---
+
+## 🛠️ Built With
+
+- React
+- Vite
+- JavaScript
+- CSS
+- VS Code
+
+---
+
+## 📊 Sample Metrics
+
+| Service | Value |
+|----------|--------|
+| IAM Users | 124 |
+| WAF Events | 45 |
+| CloudTrail Events | 1,284 |
+| Security Alerts | 12 |
+| Security Score | 92% |
+
+---
+
+## 🎯 Purpose
+
+This project was created as part of my Cloud Security and DevSecOps learning roadmap.
+
+The goal is to practice:
+
+- Security dashboard design
+- React development
+- Cloud security visualization
+- Security operations concepts
+- Cyber Threat Intelligence reporting
+
+---
+
+## 🔮 Future Enhancements
+
+- AWS SDK Integration
+- Real-time CloudTrail Logs
+- IAM User Inventory
+- MFA Compliance Tracking
+- WAF Analytics Dashboard
+- Security Risk Scoring
+- CSV/PDF Export
+- Threat Intelligence Feed Integration
+
+---
+
+## 👨‍💻 Author
+
+Alpie Asilo
+
+Cloud Security Engineer | AWS Security Enthusiast | DevSecOps Learner
+
+---
+
+## ⚠️ Disclaimer
+
+This dashboard is a learning and portfolio project.
+
+The displayed security metrics are sample data and are not connected to a live AWS environment.
